@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc:*)",
+      "Bash(npx vite:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "mcp__chrome-mcp-server__chrome_navigate",
+      "Bash(curl:*)",
+      "mcp__chrome-mcp-server__chrome_screenshot",
+      "Bash(python:*)"
+    ]
+  }
+}
